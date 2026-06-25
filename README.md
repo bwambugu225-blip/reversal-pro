@@ -1,0 +1,2 @@
+# reversal-pro
+trading bot
